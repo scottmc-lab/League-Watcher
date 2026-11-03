@@ -1,15 +1,15 @@
 {
   "league": {
     "team": "Glenburn Miners Welfare Fc Blue (2014)",
-    "played": "9",
-    "won": "7",
+    "played": "10",
+    "won": "8",
     "drawn": "1",
     "lost": "1",
-    "points": "22",
-    "pos": "2",
-    "gf": "48",
-    "ga": "26",
-    "gd": "22"
+    "points": "25",
+    "pos": "1",
+    "gf": "52",
+    "ga": "27",
+    "gd": "25"
   },
   "matches": [
     {
@@ -119,6 +119,18 @@
       "competition": "",
       "played": true,
       "score": "5-4"
+    },
+    {
+      "key": "Saturday, 31st October 2026|Glenafton Athletic (2014)|Glenburn Miners Welfare Fc Blue (2014)",
+      "date": "Saturday, 31st October 2026",
+      "date_parsed": "2026-10-31T00:00:00",
+      "time": "",
+      "home": "Glenafton Athletic (2014)",
+      "away": "Glenburn Miners Welfare Fc Blue (2014)",
+      "venue": "",
+      "competition": "",
+      "played": true,
+      "score": "1-4"
     }
   ]
 }
