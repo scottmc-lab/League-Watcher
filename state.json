@@ -1,15 +1,15 @@
 {
   "league": {
     "team": "Glenburn Miners Welfare Fc Blue (2014)",
-    "played": "10",
-    "won": "8",
+    "played": "11",
+    "won": "9",
     "drawn": "1",
     "lost": "1",
-    "points": "25",
+    "points": "28",
     "pos": "1",
-    "gf": "52",
-    "ga": "27",
-    "gd": "25"
+    "gf": "62",
+    "ga": "28",
+    "gd": "34"
   },
   "matches": [
     {
@@ -131,6 +131,18 @@
       "competition": "",
       "played": true,
       "score": "1-4"
+    },
+    {
+      "key": "Saturday, 7th November 2026|Irvine Meadow Blue (2014)|Glenburn Miners Welfare Fc Blue (2014)",
+      "date": "Saturday, 7th November 2026",
+      "date_parsed": "2026-11-07T00:00:00",
+      "time": "",
+      "home": "Irvine Meadow Blue (2014)",
+      "away": "Glenburn Miners Welfare Fc Blue (2014)",
+      "venue": "",
+      "competition": "",
+      "played": true,
+      "score": "1-10"
     }
   ]
 }
