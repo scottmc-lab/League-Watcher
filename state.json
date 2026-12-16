@@ -1,15 +1,15 @@
 {
   "league": {
     "team": "Glenburn Miners Welfare Fc Blue (2014)",
-    "played": "2",
-    "won": "0",
+    "played": "3",
+    "won": "1",
     "drawn": "0",
     "lost": "2",
-    "points": "0",
-    "pos": "10",
-    "gf": "3",
+    "points": "3",
+    "pos": "7",
+    "gf": "7",
     "ga": "16",
-    "gd": "-13"
+    "gd": "-9"
   },
   "matches": [
     {
@@ -35,6 +35,18 @@
       "competition": "",
       "played": false,
       "score": ""
+    },
+    {
+      "key": "Saturday, 5th December 2026|Glenburn Miners Welfare Fc Blue (2014)|Cambusdoon FC (2014)",
+      "date": "Saturday, 5th December 2026",
+      "date_parsed": "2026-12-05T00:00:00",
+      "time": "",
+      "home": "Glenburn Miners Welfare Fc Blue (2014)",
+      "away": "Cambusdoon FC (2014)",
+      "venue": "",
+      "competition": "",
+      "played": true,
+      "score": "4-0"
     },
     {
       "key": "Saturday, 12th December 2026|Glenburn Miners Welfare Fc Blue (2014)|Kilwinning Rangers FC (2014)",
